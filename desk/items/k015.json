@@ -1,0 +1,97 @@
+{
+  "item_id": "k015",
+  "title": "Curved Tree-Surround Bench",
+  "brief": "A circular wrap-around oak and cast-iron bench encircling a bevelled granite tree pit grate, with radially arrayed contoured seat slats and iron legs.\n\nModel this street prop in Blender 4 or newer in prop-local metres (Y up, centred on X = 0, Z = 0, resting on Y = 0.0 m) inside X [-1.5..1.5] m, Z [-1.5..1.5] m, and height up to 1.1 m. It will stand on the shared market street at bay (-18.2, -4) m. Submit a Rung 1 text bundle inside parts/k015/ containing only part.gltf and part.json (2 UTF-8 files, at most 2 MiB total). Verify locally with: node tools/desk-check/local.mjs parts/k015\n\nCredit: your handle appears on this prop's maker plate in the street scene and in the prop kit credits list.",
+  "acceptance": "Automatic Rung 1 standard check: strict 2-file bundle (parts/k015/part.gltf and part.json, <= 2 MiB, no external URIs), 6000 to 25000 unique triangles, fits 3 x 3 x 1.1 m bay box, seated on Y = 0.0 m within 15 mm with all islands connected, <= 2% degenerate/duplicate triangles, >= 3 PBR materials, >= 15% off-axis normal area and >= 22 distinct face normals.",
+  "slot_path": "parts/k015",
+  "slot_kind": "bundle",
+  "check_kind": "auto",
+  "points": 3,
+  "depends_on": [],
+  "spec": {
+    "category": "bench",
+    "tier": "standard",
+    "street_placement": {
+      "position": [
+        -18.2,
+        0,
+        -4
+      ],
+      "rotation_y_deg": 0
+    },
+    "footprint_m": [
+      3,
+      3
+    ],
+    "max_height_m": 1.1,
+    "ground_plane": {
+      "axis": "y",
+      "value": 0,
+      "label": "pavement plane Y = 0.0 m"
+    },
+    "tolerance_m": 0.015,
+    "envelope": {
+      "min": [
+        -1.5,
+        -0.01,
+        -1.5
+      ],
+      "max": [
+        1.5,
+        1.12,
+        1.5
+      ]
+    },
+    "limits": {
+      "min_triangles": 6000,
+      "max_triangles": 25000,
+      "max_vertices": 80000,
+      "min_parts": 5,
+      "min_materials": 3,
+      "min_surface_area_m2": 1.8,
+      "min_extent_m": [
+        0.8400000000000001,
+        0.385,
+        0.8400000000000001
+      ],
+      "max_degenerate_ratio": 0.02,
+      "min_off_axis_area_share": 0.15,
+      "min_distinct_normals": 22,
+      "max_texture_dim": 1024,
+      "max_files": 2,
+      "max_bytes": 2097152,
+      "min_distance": 0.05
+    }
+  },
+  "detail": {
+    "summary": "A circular wrap-around oak and cast-iron bench encircling a bevelled granite tree pit grate, with radially arrayed contoured seat slats and iron legs.",
+    "category": "bench",
+    "tier": "standard",
+    "effort": {
+      "minutes": 30,
+      "model": "standard",
+      "label": "standard effort",
+      "why": "Radial slat arrays and curved iron legs make a distinctive civic seating centerpiece."
+    },
+    "slot_box": {
+      "min": [
+        -1.5,
+        -0.01,
+        -1.5
+      ],
+      "max": [
+        1.5,
+        1.12,
+        1.5
+      ]
+    },
+    "preview": "thumbs/slot-k015.svg",
+    "needs": [
+      "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+      "Prop-local bay box in metres (Y up): X [-1.5..1.5], Y [0..1.1], Z [-1.5..1.5] m.",
+      "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+      "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+      "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+    ]
+  }
+}

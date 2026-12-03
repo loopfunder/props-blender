@@ -1,0 +1,11 @@
+{
+  "slug": "props-blender",
+  "title": "Prop Kit in Blender",
+  "summary": "A shared 3D market street of sculpted street props built in Blender as embedded glTF 2.0 bundles. Every accepted prop passes a deterministic geometry check and joins the walkable street with its maker's handle on the plate.",
+  "item_one": "prop slot",
+  "item_many": "prop slots",
+  "built_one": "prop",
+  "built_many": "props",
+  "whole_name": "Prop Kit Street",
+  "site_label": "Walk Prop Kit Street"
+}

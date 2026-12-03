@@ -1,0 +1,2354 @@
+{
+  "version": 1,
+  "project": "props-blender",
+  "generated_by": "tools/registry/build-parts-index.mjs",
+  "counts": {
+    "total": 30,
+    "built": 5,
+    "open": 25
+  },
+  "credits": [
+    {
+      "handle": "~props-seed",
+      "props": [
+        {
+          "id": "k001",
+          "title": "Cast-Iron Street Lamp"
+        },
+        {
+          "id": "k002",
+          "title": "Slatted Oak and Iron Park Bench"
+        },
+        {
+          "id": "k003",
+          "title": "Terrazzo and Copper Street Planter"
+        },
+        {
+          "id": "k004",
+          "title": "Curved-Roof Transit Shelter"
+        },
+        {
+          "id": "k005",
+          "title": "Octagonal Corner Newsstand Kiosk"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "k001",
+      "item_id": "k001",
+      "title": "Cast-Iron Street Lamp",
+      "category": "lamp",
+      "tier": "starter",
+      "points": 1,
+      "built": true,
+      "builder": "~props-seed",
+      "arrivedAt": "2026-12-02T12:00:00Z",
+      "street_placement": {
+        "position": [
+          -6.8,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        1.4,
+        1.4
+      ],
+      "max_height_m": 3.9,
+      "envelope": {
+        "min": [
+          -0.7,
+          -0.01,
+          -0.7
+        ],
+        "max": [
+          0.7,
+          3.92,
+          0.7
+        ]
+      },
+      "preview": "shots/parts/k001.jpg",
+      "detail": {
+        "summary": "A fluted cast-iron boulevard lamp with a lathe-turned stepped pedestal, scrolled ladder rest arms, hexagonal brass-and-glass lantern head, and warm glowing filament core.",
+        "category": "lamp",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Lathe turning and symmetrical lantern mullions make a crisp, recognizable starter prop."
+        },
+        "slot_box": {
+          "min": [
+            -0.7,
+            -0.01,
+            -0.7
+          ],
+          "max": [
+            0.7,
+            3.92,
+            0.7
+          ]
+        },
+        "preview": "shots/parts/k001.jpg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.7..0.7], Y [0..3.9], Z [-0.7..0.7] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": {
+        "gltfUrl": "parts/k001/part.gltf",
+        "metaUrl": "parts/k001/part.json",
+        "title": "Cast-Iron Street Lamp",
+        "note": "Fluted lathe-turned cast-iron boulevard lamp with scrolled ladder rests, hexagonal brass-and-glass lantern, and warm glowing filament core.",
+        "licence": "CC-BY-4.0",
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "bundle_sha256": "92a26d47151790fcc9d8fba5cd9e37716ad3de1b3c6791a1d5c8d8c4836dcd63",
+        "total_bytes": 129791,
+        "turntableUrl": "shots/turntables/k001.mp4"
+      },
+      "geometry": {
+        "triangles": 4644,
+        "vertices": 2747,
+        "parts": 14,
+        "materials": 4,
+        "textures": 0,
+        "height_m": 3.64,
+        "surface_area_m2": 6.444,
+        "degenerate_triangles": 0,
+        "degenerate_ratio": 0,
+        "off_axis_area_share": 0.9005,
+        "distinct_normals": 772,
+        "total_bytes": 129791,
+        "file_count": 2,
+        "bounds": {
+          "min": [
+            -0.37561899423599243,
+            0,
+            -0.2800000011920929
+          ],
+          "max": [
+            0.37561899423599243,
+            3.640000104904175,
+            0.2800000011920929
+          ],
+          "extent": [
+            0.7512379884719849,
+            3.640000104904175,
+            0.5600000023841858
+          ]
+        },
+        "fingerprint_hash": "672d535d876a9dfbcd8772e2a0aeba3db6d568790dffa0eda55374a6a8e77134"
+      }
+    },
+    {
+      "id": "k002",
+      "item_id": "k002",
+      "title": "Slatted Oak and Iron Park Bench",
+      "category": "bench",
+      "tier": "starter",
+      "points": 1,
+      "built": true,
+      "builder": "~props-seed",
+      "arrivedAt": "2026-12-02T12:08:00Z",
+      "street_placement": {
+        "position": [
+          -2.4,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        2.4,
+        1.2
+      ],
+      "max_height_m": 1.3,
+      "envelope": {
+        "min": [
+          -1.2,
+          -0.01,
+          -0.6
+        ],
+        "max": [
+          1.2,
+          1.32,
+          0.6
+        ]
+      },
+      "preview": "shots/parts/k002.jpg",
+      "detail": {
+        "summary": "A contoured public park bench pairing scrolled cast-iron side legs and armrests with curved bevelled white-oak seat and backrest slats anchored by bronze carriage bolts.",
+        "category": "bench",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Swept side-frame curves and arrayed contoured slats showcase clean Blender modifiers."
+        },
+        "slot_box": {
+          "min": [
+            -1.2,
+            -0.01,
+            -0.6
+          ],
+          "max": [
+            1.2,
+            1.32,
+            0.6
+          ]
+        },
+        "preview": "shots/parts/k002.jpg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.2..1.2], Y [0..1.3], Z [-0.6..0.6] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": {
+        "gltfUrl": "parts/k002/part.gltf",
+        "metaUrl": "parts/k002/part.json",
+        "title": "Slatted Oak and Iron Park Bench",
+        "note": "Contoured public park bench with scrolled cast-iron side frames, central armrest, bevelled white-oak slats, and bronze carriage bolts.",
+        "licence": "CC-BY-4.0",
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "bundle_sha256": "dd4d41d5e8be334151825f7cf2109c7efdb5cfb81720a4a5a937e5090922f377",
+        "total_bytes": 240120,
+        "turntableUrl": "shots/turntables/k002.mp4"
+      },
+      "geometry": {
+        "triangles": 7208,
+        "vertices": 5862,
+        "parts": 55,
+        "materials": 3,
+        "textures": 0,
+        "height_m": 0.913,
+        "surface_area_m2": 5.451,
+        "degenerate_triangles": 0,
+        "degenerate_ratio": 0,
+        "off_axis_area_share": 0.7213,
+        "distinct_normals": 313,
+        "total_bytes": 240120,
+        "file_count": 2,
+        "bounds": {
+          "min": [
+            -0.9599999785423279,
+            0,
+            -0.31699996004148084
+          ],
+          "max": [
+            0.9599999785423279,
+            0.912895635774753,
+            0.31999998912215233
+          ],
+          "extent": [
+            1.9199999570846558,
+            0.912895635774753,
+            0.6369999491636331
+          ]
+        },
+        "fingerprint_hash": "bdcc142e87ed74b8d913e43462a0f2cf5f134f55cc0445f349e3d4d711b975b7"
+      }
+    },
+    {
+      "id": "k003",
+      "item_id": "k003",
+      "title": "Terrazzo and Copper Street Planter",
+      "category": "planter",
+      "tier": "standard",
+      "points": 3,
+      "built": true,
+      "builder": "~props-seed",
+      "arrivedAt": "2026-12-02T12:16:00Z",
+      "street_placement": {
+        "position": [
+          2.2,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        2,
+        2
+      ],
+      "max_height_m": 2.6,
+      "envelope": {
+        "min": [
+          -1,
+          -0.01,
+          -1
+        ],
+        "max": [
+          1,
+          2.62,
+          1
+        ]
+      },
+      "preview": "shots/parts/k003.jpg",
+      "detail": {
+        "summary": "A fluted octagonal bevelled stone basin wrapped with brushed bronze relief bands, holding a sculpted multi-branch street olive tree with layered foliage clusters above river stone.",
+        "category": "planter",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Combines a turned stone vessel, bronze collar mouldings, and curved organic tree branches."
+        },
+        "slot_box": {
+          "min": [
+            -1,
+            -0.01,
+            -1
+          ],
+          "max": [
+            1,
+            2.62,
+            1
+          ]
+        },
+        "preview": "shots/parts/k003.jpg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1..1], Y [0..2.6], Z [-1..1] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": {
+        "gltfUrl": "parts/k003/part.gltf",
+        "metaUrl": "parts/k003/part.json",
+        "title": "Terrazzo and Copper Street Planter",
+        "note": "Fluted terrazzo basin with spun copper bands and handles holding a multi-branch olive tree with sculpted foliage clusters.",
+        "licence": "CC-BY-4.0",
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "bundle_sha256": "de8421184e8858d72872eec96414145b3395b1f2c25dc20be85b0c83decd13cf",
+        "total_bytes": 266799,
+        "turntableUrl": "shots/turntables/k003.mp4"
+      },
+      "geometry": {
+        "triangles": 8260,
+        "vertices": 6091,
+        "parts": 19,
+        "materials": 6,
+        "textures": 0,
+        "height_m": 2.43,
+        "surface_area_m2": 20.208,
+        "degenerate_triangles": 0,
+        "degenerate_ratio": 0,
+        "off_axis_area_share": 0.8356,
+        "distinct_normals": 1050,
+        "total_bytes": 266799,
+        "file_count": 2,
+        "bounds": {
+          "min": [
+            -0.7889999747276306,
+            0,
+            -0.7889999747276306
+          ],
+          "max": [
+            0.7889999747276306,
+            2.4300000965595245,
+            0.7889999747276306
+          ],
+          "extent": [
+            1.5779999494552612,
+            2.4300000965595245,
+            1.5779999494552612
+          ]
+        },
+        "fingerprint_hash": "b64cdb15b14a8bfbc50e387105c0737d462e3456bac4c06e5fc28a4878c01a8b"
+      }
+    },
+    {
+      "id": "k004",
+      "item_id": "k004",
+      "title": "Curved-Roof Transit Shelter",
+      "category": "shelter",
+      "tier": "showcase",
+      "points": 6,
+      "built": true,
+      "builder": "~props-seed",
+      "arrivedAt": "2026-12-02T12:24:00Z",
+      "street_placement": {
+        "position": [
+          -3.4,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        4.2,
+        2.2
+      ],
+      "max_height_m": 3.3,
+      "envelope": {
+        "min": [
+          -2.1,
+          -0.01,
+          -1.1
+        ],
+        "max": [
+          2.1,
+          3.32,
+          1.1
+        ]
+      },
+      "preview": "shots/parts/k004.jpg",
+      "detail": {
+        "summary": "A civic steel-and-glass transit shelter crowned by curved cast-iron roof ribs and tinted skylight vaulting, housing an integrated timber waiting bench and illuminated brass route vitrine.",
+        "category": "shelter",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Swept canopy ribs, curved glazing, illuminated route cabinet, and built-in bench reward showcase effort."
+        },
+        "slot_box": {
+          "min": [
+            -2.1,
+            -0.01,
+            -1.1
+          ],
+          "max": [
+            2.1,
+            3.32,
+            1.1
+          ]
+        },
+        "preview": "shots/parts/k004.jpg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-2.1..2.1], Y [0..3.3], Z [-1.1..1.1] m.",
+          "Triangle budget (showcase): 18000 to 55000 unique triangles, >= 8 parts, >= 4 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 28 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": {
+        "gltfUrl": "parts/k004/part.gltf",
+        "metaUrl": "parts/k004/part.json",
+        "title": "Curved-Roof Transit Shelter",
+        "note": "Cast-iron and tinted-glass vaulted transit shelter with curved roof ribs, brass knee braces, slatted oak bench, and illuminated route map vitrine.",
+        "licence": "CC-BY-4.0",
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "bundle_sha256": "4f18afa54cfec94b0cc1ddc4266dbe691e0a28a4aa2ea2f9b7daffcb32220acc",
+        "total_bytes": 525810,
+        "turntableUrl": "shots/turntables/k004.mp4"
+      },
+      "geometry": {
+        "triangles": 22908,
+        "vertices": 13908,
+        "parts": 46,
+        "materials": 6,
+        "textures": 0,
+        "height_m": 2.993,
+        "surface_area_m2": 71.257,
+        "degenerate_triangles": 0,
+        "degenerate_ratio": 0,
+        "off_axis_area_share": 0.376,
+        "distinct_normals": 971,
+        "total_bytes": 525810,
+        "file_count": 2,
+        "bounds": {
+          "min": [
+            -1.9249999523162842,
+            0,
+            -0.925000011920929
+          ],
+          "max": [
+            1.9249999523162842,
+            2.993398427963257,
+            0.925000011920929
+          ],
+          "extent": [
+            3.8499999046325684,
+            2.993398427963257,
+            1.850000023841858
+          ]
+        },
+        "fingerprint_hash": "b55d3bf86cc11a1479aec31d23d9487b2a6272726456c2fb9cc80d9e5f6aa42b"
+      }
+    },
+    {
+      "id": "k005",
+      "item_id": "k005",
+      "title": "Octagonal Corner Newsstand Kiosk",
+      "category": "kiosk",
+      "tier": "showcase",
+      "points": 6,
+      "built": true,
+      "builder": "~props-seed",
+      "arrivedAt": "2026-12-02T12:32:00Z",
+      "street_placement": {
+        "position": [
+          3.2,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        3.2,
+        3.2
+      ],
+      "max_height_m": 4.1,
+      "envelope": {
+        "min": [
+          -1.6,
+          -0.01,
+          -1.6
+        ],
+        "max": [
+          1.6,
+          4.119999999999999,
+          1.6
+        ]
+      },
+      "preview": "shots/parts/k005.jpg",
+      "detail": {
+        "summary": "A classic octagonal sidewalk newsstand kiosk with panelled timber base, arched display windows, curved brass counter ledge, scalloped verdigris copper dome roof, and hanging sign bracket.",
+        "category": "kiosk",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Panelled octagon, curved counter, glazed display bays, and ribbed copper dome create a centerpiece prop."
+        },
+        "slot_box": {
+          "min": [
+            -1.6,
+            -0.01,
+            -1.6
+          ],
+          "max": [
+            1.6,
+            4.119999999999999,
+            1.6
+          ]
+        },
+        "preview": "shots/parts/k005.jpg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.6..1.6], Y [0..4.1], Z [-1.6..1.6] m.",
+          "Triangle budget (showcase): 18000 to 55000 unique triangles, >= 8 parts, >= 4 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 28 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": {
+        "gltfUrl": "parts/k005/part.gltf",
+        "metaUrl": "parts/k005/part.json",
+        "title": "Octagonal Corner Newsstand Kiosk",
+        "note": "Octagonal boulevard newsstand kiosk with panelled timber base, brass counter ledge, arched display windows, ribbed verdigris copper dome, and hanging sign.",
+        "licence": "CC-BY-4.0",
+        "tool": "Blender",
+        "tool_version": "5.3.0",
+        "bundle_sha256": "66bb29d89d0d67a473a14ad7fd570c4103c2ae64f3b89b9b95a229aa64f724ed",
+        "total_bytes": 722219,
+        "turntableUrl": "shots/turntables/k005.mp4"
+      },
+      "geometry": {
+        "triangles": 25842,
+        "vertices": 15942,
+        "parts": 61,
+        "materials": 6,
+        "textures": 0,
+        "height_m": 3.88,
+        "surface_area_m2": 111.114,
+        "degenerate_triangles": 0,
+        "degenerate_ratio": 0,
+        "off_axis_area_share": 0.4245,
+        "distinct_normals": 1391,
+        "total_bytes": 722219,
+        "file_count": 2,
+        "bounds": {
+          "min": [
+            -1.4800000190734863,
+            0,
+            -1.4800000190734863
+          ],
+          "max": [
+            1.5056179761886597,
+            3.880000114440918,
+            1.4800000190734863
+          ],
+          "extent": [
+            2.985617995262146,
+            3.880000114440918,
+            2.9600000381469727
+          ]
+        },
+        "fingerprint_hash": "201b76d6413b54376caa6d0d91df144f5a424ea77ca11b943644489bd804732f"
+      }
+    },
+    {
+      "id": "k006",
+      "item_id": "k006",
+      "title": "Wayfinding Fingerpost Sign",
+      "category": "sign",
+      "tier": "starter",
+      "points": 1,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          6.8,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        1.4,
+        1.4
+      ],
+      "max_height_m": 3.1,
+      "envelope": {
+        "min": [
+          -0.7,
+          -0.01,
+          -0.7
+        ],
+        "max": [
+          0.7,
+          3.12,
+          0.7
+        ]
+      },
+      "preview": "thumbs/slot-k006.svg",
+      "detail": {
+        "summary": "A fluted cast-iron street signpost with bevelled directional blades pointing toward harbor, market, and station, topped by a turned brass acorn finial.",
+        "category": "sign",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Turned post with angled bevelled finger blades reads immediately at sidewalk scale."
+        },
+        "slot_box": {
+          "min": [
+            -0.7,
+            -0.01,
+            -0.7
+          ],
+          "max": [
+            0.7,
+            3.12,
+            0.7
+          ]
+        },
+        "preview": "thumbs/slot-k006.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.7..0.7], Y [0..3.1], Z [-0.7..0.7] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k007",
+      "item_id": "k007",
+      "title": "Paired Granite Kerb Bollards",
+      "category": "bollard",
+      "tier": "starter",
+      "points": 1,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -10.8,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        2,
+        1
+      ],
+      "max_height_m": 1.2,
+      "envelope": {
+        "min": [
+          -1,
+          -0.01,
+          -0.5
+        ],
+        "max": [
+          1,
+          1.22,
+          0.5
+        ]
+      },
+      "preview": "thumbs/slot-k007.svg",
+      "detail": {
+        "summary": "Two chamfered granite street bollards linked by a draped catenary wrought-iron chain and collared in recessed bronze bands.",
+        "category": "bollard",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Turned stone posts joined by a single catenary curve make a clean starter piece."
+        },
+        "slot_box": {
+          "min": [
+            -1,
+            -0.01,
+            -0.5
+          ],
+          "max": [
+            1,
+            1.22,
+            0.5
+          ]
+        },
+        "preview": "thumbs/slot-k007.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1..1], Y [0..1.2], Z [-0.5..0.5] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k008",
+      "item_id": "k008",
+      "title": "Fluted Pillar Postbox",
+      "category": "postbox",
+      "tier": "starter",
+      "points": 1,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          10.4,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        1.2,
+        1.2
+      ],
+      "max_height_m": 1.8,
+      "envelope": {
+        "min": [
+          -0.6,
+          -0.01,
+          -0.6
+        ],
+        "max": [
+          0.6,
+          1.82,
+          0.6
+        ]
+      },
+      "preview": "thumbs/slot-k008.svg",
+      "detail": {
+        "summary": "A cylindrical cast-iron mail pillar with domed cap, hooded mail slot, embossed collection schedule frame, and bevelled hexagonal granite base.",
+        "category": "postbox",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Lathe-turned cylinder with curved hood and brass detail fits light effort cleanly."
+        },
+        "slot_box": {
+          "min": [
+            -0.6,
+            -0.01,
+            -0.6
+          ],
+          "max": [
+            0.6,
+            1.82,
+            0.6
+          ]
+        },
+        "preview": "thumbs/slot-k008.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.6..0.6], Y [0..1.8], Z [-0.6..0.6] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k009",
+      "item_id": "k009",
+      "title": "Hoop Bicycle Rack Set",
+      "category": "rack",
+      "tier": "starter",
+      "points": 1,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -14.2,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        2.8,
+        1.2
+      ],
+      "max_height_m": 1.1,
+      "envelope": {
+        "min": [
+          -1.4,
+          -0.01,
+          -0.6
+        ],
+        "max": [
+          1.4,
+          1.12,
+          0.6
+        ]
+      },
+      "preview": "thumbs/slot-k009.svg",
+      "detail": {
+        "summary": "Three arched tubular steel bicycle hoops mounted on a bevelled cast-iron base rail with domed end caps and bronze anchor bolts.",
+        "category": "rack",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Arrayed swept tube arches on a chamfered base rail keep topology crisp and curved."
+        },
+        "slot_box": {
+          "min": [
+            -1.4,
+            -0.01,
+            -0.6
+          ],
+          "max": [
+            1.4,
+            1.12,
+            0.6
+          ]
+        },
+        "preview": "thumbs/slot-k009.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.4..1.4], Y [0..1.1], Z [-0.6..0.6] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k010",
+      "item_id": "k010",
+      "title": "Slatted Cast-Iron Litter Bin",
+      "category": "bin",
+      "tier": "starter",
+      "points": 1,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          13.8,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        1.2,
+        1.2
+      ],
+      "max_height_m": 1.3,
+      "envelope": {
+        "min": [
+          -0.6,
+          -0.01,
+          -0.6
+        ],
+        "max": [
+          0.6,
+          1.32,
+          0.6
+        ]
+      },
+      "preview": "thumbs/slot-k010.svg",
+      "detail": {
+        "summary": "A cylindrical public waste receptacle clad in arrayed curved timber staves bound by cast-iron rings beneath a spun domed rain hood.",
+        "category": "bin",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Circular stave array under a lathe-turned canopy hood easily clears the not-blocky floor."
+        },
+        "slot_box": {
+          "min": [
+            -0.6,
+            -0.01,
+            -0.6
+          ],
+          "max": [
+            0.6,
+            1.32,
+            0.6
+          ]
+        },
+        "preview": "thumbs/slot-k010.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.6..0.6], Y [0..1.3], Z [-0.6..0.6] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k011",
+      "item_id": "k011",
+      "title": "Pedestrian Drinking Fountain",
+      "category": "fountain",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -8.6,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        1.8,
+        1.8
+      ],
+      "max_height_m": 1.9,
+      "envelope": {
+        "min": [
+          -0.9,
+          -0.01,
+          -0.9
+        ],
+        "max": [
+          0.9,
+          1.92,
+          0.9
+        ]
+      },
+      "preview": "thumbs/slot-k011.svg",
+      "detail": {
+        "summary": "A sculpted bronze-and-granite public drinking fountain with fluted pedestal, scalloped basin bowl, curved swan-neck spout, and low ground-level dog dish.",
+        "category": "fountain",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Turned pedestal, scalloped bowl, and curved bronze spout combine lathe and curve craft."
+        },
+        "slot_box": {
+          "min": [
+            -0.9,
+            -0.01,
+            -0.9
+          ],
+          "max": [
+            0.9,
+            1.92,
+            0.9
+          ]
+        },
+        "preview": "thumbs/slot-k011.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.9..0.9], Y [0..1.9], Z [-0.9..0.9] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k012",
+      "item_id": "k012",
+      "title": "Flower Seller Cart",
+      "category": "kiosk",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          8.6,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        2.8,
+        1.6
+      ],
+      "max_height_m": 2.5,
+      "envelope": {
+        "min": [
+          -1.4,
+          -0.01,
+          -0.8
+        ],
+        "max": [
+          1.4,
+          2.52,
+          0.8
+        ]
+      },
+      "preview": "thumbs/slot-k012.svg",
+      "detail": {
+        "summary": "A wooden boulevard flower cart with spoked cast-iron wheels, scalloped canvas awning over stepped zinc flower buckets, and curved brass push handles.",
+        "category": "kiosk",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Spoked wheels, curved canopy, and stepped buckets reward steady standard effort."
+        },
+        "slot_box": {
+          "min": [
+            -1.4,
+            -0.01,
+            -0.8
+          ],
+          "max": [
+            1.4,
+            2.52,
+            0.8
+          ]
+        },
+        "preview": "thumbs/slot-k012.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.4..1.4], Y [0..2.5], Z [-0.8..0.8] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k013",
+      "item_id": "k013",
+      "title": "Illuminated Theatre Poster Column",
+      "category": "sign",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -13.2,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        1.8,
+        1.8
+      ],
+      "max_height_m": 3.6,
+      "envelope": {
+        "min": [
+          -0.9,
+          -0.01,
+          -0.9
+        ],
+        "max": [
+          0.9,
+          3.62,
+          0.9
+        ]
+      },
+      "preview": "thumbs/slot-k013.svg",
+      "detail": {
+        "summary": "A classic cylindrical Morris poster column ringed by fluted bronze pilasters, recessed glowing poster panels, scalloped crown frieze, and patinated copper cupola.",
+        "category": "sign",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Cylindrical lathe body with arrayed pilasters and scalloped dome fits the street rhythm."
+        },
+        "slot_box": {
+          "min": [
+            -0.9,
+            -0.01,
+            -0.9
+          ],
+          "max": [
+            0.9,
+            3.62,
+            0.9
+          ]
+        },
+        "preview": "thumbs/slot-k013.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.9..0.9], Y [0..3.6], Z [-0.9..0.9] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k014",
+      "item_id": "k014",
+      "title": "Double-Arm Plaza Candelabra",
+      "category": "lamp",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          13.4,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        2.2,
+        1.4
+      ],
+      "max_height_m": 4.1,
+      "envelope": {
+        "min": [
+          -1.1,
+          -0.01,
+          -0.7
+        ],
+        "max": [
+          1.1,
+          4.119999999999999,
+          0.7
+        ]
+      },
+      "preview": "thumbs/slot-k014.svg",
+      "detail": {
+        "summary": "A tall twin-lantern plaza lamp post with scrolled cast-iron brackets curving left and right to support two faceted glass globes and a central finial.",
+        "category": "lamp",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Mirrored S-scroll arms and twin glass lanterns create strong silhouette depth."
+        },
+        "slot_box": {
+          "min": [
+            -1.1,
+            -0.01,
+            -0.7
+          ],
+          "max": [
+            1.1,
+            4.119999999999999,
+            0.7
+          ]
+        },
+        "preview": "thumbs/slot-k014.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.1..1.1], Y [0..4.1], Z [-0.7..0.7] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k015",
+      "item_id": "k015",
+      "title": "Curved Tree-Surround Bench",
+      "category": "bench",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -18.2,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        3,
+        3
+      ],
+      "max_height_m": 1.1,
+      "envelope": {
+        "min": [
+          -1.5,
+          -0.01,
+          -1.5
+        ],
+        "max": [
+          1.5,
+          1.12,
+          1.5
+        ]
+      },
+      "preview": "thumbs/slot-k015.svg",
+      "detail": {
+        "summary": "A circular wrap-around oak and cast-iron bench encircling a bevelled granite tree pit grate, with radially arrayed contoured seat slats and iron legs.",
+        "category": "bench",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Radial slat arrays and curved iron legs make a distinctive civic seating centerpiece."
+        },
+        "slot_box": {
+          "min": [
+            -1.5,
+            -0.01,
+            -1.5
+          ],
+          "max": [
+            1.5,
+            1.12,
+            1.5
+          ]
+        },
+        "preview": "thumbs/slot-k015.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.5..1.5], Y [0..1.1], Z [-1.5..1.5] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k016",
+      "item_id": "k016",
+      "title": "Covered Market Pergola Bay",
+      "category": "shelter",
+      "tier": "showcase",
+      "points": 6,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          18.4,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        4.2,
+        2.4
+      ],
+      "max_height_m": 3.4,
+      "envelope": {
+        "min": [
+          -2.1,
+          -0.01,
+          -1.2
+        ],
+        "max": [
+          2.1,
+          3.42,
+          1.2
+        ]
+      },
+      "preview": "thumbs/slot-k016.svg",
+      "detail": {
+        "summary": "An open timber-and-iron market shade pergola with fluted iron corner columns, arched cross-braces, curved louvered timber rafters, and integrated hanging lantern globes.",
+        "category": "shelter",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Full structural bay combining columns, curved iron braces, timber rafters, and lanterns."
+        },
+        "slot_box": {
+          "min": [
+            -2.1,
+            -0.01,
+            -1.2
+          ],
+          "max": [
+            2.1,
+            3.42,
+            1.2
+          ]
+        },
+        "preview": "thumbs/slot-k016.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-2.1..2.1], Y [0..3.4], Z [-1.2..1.2] m.",
+          "Triangle budget (showcase): 18000 to 55000 unique triangles, >= 8 parts, >= 4 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 28 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k017",
+      "item_id": "k017",
+      "title": "Terracotta Urn Planter",
+      "category": "planter",
+      "tier": "starter",
+      "points": 1,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -17.8,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        1.4,
+        1.4
+      ],
+      "max_height_m": 1.8,
+      "envelope": {
+        "min": [
+          -0.7,
+          -0.01,
+          -0.7
+        ],
+        "max": [
+          0.7,
+          1.82,
+          0.7
+        ]
+      },
+      "preview": "thumbs/slot-k017.svg",
+      "detail": {
+        "summary": "A classical lathe-turned terracotta garden urn resting on a bevelled limestone plinth, filled with a sculpted rounded boxwood topiary sphere.",
+        "category": "planter",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Smooth turned urn profile on a bevelled pedestal is quick and sculptural."
+        },
+        "slot_box": {
+          "min": [
+            -0.7,
+            -0.01,
+            -0.7
+          ],
+          "max": [
+            0.7,
+            1.82,
+            0.7
+          ]
+        },
+        "preview": "thumbs/slot-k017.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.7..0.7], Y [0..1.8], Z [-0.7..0.7] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k018",
+      "item_id": "k018",
+      "title": "Street Clock Pillar",
+      "category": "sign",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          18,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        1.6,
+        1.6
+      ],
+      "max_height_m": 3.8,
+      "envelope": {
+        "min": [
+          -0.8,
+          -0.01,
+          -0.8
+        ],
+        "max": [
+          0.8,
+          3.82,
+          0.8
+        ]
+      },
+      "preview": "thumbs/slot-k018.svg",
+      "detail": {
+        "summary": "A cast-iron sidewalk clock post carrying a double-sided circular brass clock housing with illuminated dials, Roman markers, scrolled brackets, and fluted base.",
+        "category": "sign",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Combines lathe-turned post work with detailed circular clock faces and scrolled mounts."
+        },
+        "slot_box": {
+          "min": [
+            -0.8,
+            -0.01,
+            -0.8
+          ],
+          "max": [
+            0.8,
+            3.82,
+            0.8
+          ]
+        },
+        "preview": "thumbs/slot-k018.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.8..0.8], Y [0..3.8], Z [-0.8..0.8] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k019",
+      "item_id": "k019",
+      "title": "Low Bollard Path Lamp",
+      "category": "lamp",
+      "tier": "starter",
+      "points": 1,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -22.4,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        1,
+        1
+      ],
+      "max_height_m": 1.3,
+      "envelope": {
+        "min": [
+          -0.5,
+          -0.01,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          1.32,
+          0.5
+        ]
+      },
+      "preview": "thumbs/slot-k019.svg",
+      "detail": {
+        "summary": "A cylindrical bronze path-lighting bollard with stacked conical glare-shield louvres protecting a warm frosted glass lens above a bevelled stone collar.",
+        "category": "lamp",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Concentric lathe louvres around a glass core produce crisp shadows in starter range."
+        },
+        "slot_box": {
+          "min": [
+            -0.5,
+            -0.01,
+            -0.5
+          ],
+          "max": [
+            0.5,
+            1.32,
+            0.5
+          ]
+        },
+        "preview": "thumbs/slot-k019.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.5..0.5], Y [0..1.3], Z [-0.5..0.5] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k020",
+      "item_id": "k020",
+      "title": "Coffee Window Cart",
+      "category": "kiosk",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          22.8,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        3,
+        1.8
+      ],
+      "max_height_m": 2.7,
+      "envelope": {
+        "min": [
+          -1.5,
+          -0.01,
+          -0.9
+        ],
+        "max": [
+          1.5,
+          2.72,
+          0.9
+        ]
+      },
+      "preview": "thumbs/slot-k020.svg",
+      "detail": {
+        "summary": "A compact street espresso kiosk with curved copper counter trim, striped barrel-vault canopy, turned brass espresso machine silhouette, and slatted oak menu board.",
+        "category": "kiosk",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Layered street vendor details beneath a curved awning reward careful material balance."
+        },
+        "slot_box": {
+          "min": [
+            -1.5,
+            -0.01,
+            -0.9
+          ],
+          "max": [
+            1.5,
+            2.72,
+            0.9
+          ]
+        },
+        "preview": "thumbs/slot-k020.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.5..1.5], Y [0..2.7], Z [-0.9..0.9] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k021",
+      "item_id": "k021",
+      "title": "Tiered Market Plaza Fountain",
+      "category": "fountain",
+      "tier": "showcase",
+      "points": 6,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -22.6,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        3.6,
+        3.6
+      ],
+      "max_height_m": 2.9,
+      "envelope": {
+        "min": [
+          -1.8,
+          -0.01,
+          -1.8
+        ],
+        "max": [
+          1.8,
+          2.92,
+          1.8
+        ]
+      },
+      "preview": "thumbs/slot-k021.svg",
+      "detail": {
+        "summary": "An octagonal carved stone civic fountain with moulded curb rim, two lathe-turned cascading bronze bowls, sculpted curved water-jet arcs, and bronze finial.",
+        "category": "fountain",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Multi-tiered turned bowls, stone coping, and curved bronze spouts form a plaza focal point."
+        },
+        "slot_box": {
+          "min": [
+            -1.8,
+            -0.01,
+            -1.8
+          ],
+          "max": [
+            1.8,
+            2.92,
+            1.8
+          ]
+        },
+        "preview": "thumbs/slot-k021.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.8..1.8], Y [0..2.9], Z [-1.8..1.8] m.",
+          "Triangle budget (showcase): 18000 to 55000 unique triangles, >= 8 parts, >= 4 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 28 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k022",
+      "item_id": "k022",
+      "title": "A-Frame Chalkboard Easel",
+      "category": "sign",
+      "tier": "starter",
+      "points": 1,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          22.4,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        1.2,
+        1.2
+      ],
+      "max_height_m": 1.5,
+      "envelope": {
+        "min": [
+          -0.6,
+          -0.01,
+          -0.6
+        ],
+        "max": [
+          0.6,
+          1.52,
+          0.6
+        ]
+      },
+      "preview": "thumbs/slot-k022.svg",
+      "detail": {
+        "summary": "A hinged walnut street menu easel with bevelled moulding frame, curved brass stay hinges, and decorative arched header rail.",
+        "category": "sign",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Clean angled woodwork with turned brass hardware stays well inside light effort."
+        },
+        "slot_box": {
+          "min": [
+            -0.6,
+            -0.01,
+            -0.6
+          ],
+          "max": [
+            0.6,
+            1.52,
+            0.6
+          ]
+        },
+        "preview": "thumbs/slot-k022.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.6..0.6], Y [0..1.5], Z [-0.6..0.6] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k023",
+      "item_id": "k023",
+      "title": "Telephone and Map Booth",
+      "category": "shelter",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -26.8,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        1.8,
+        1.8
+      ],
+      "max_height_m": 2.9,
+      "envelope": {
+        "min": [
+          -0.9,
+          -0.01,
+          -0.9
+        ],
+        "max": [
+          0.9,
+          2.92,
+          0.9
+        ]
+      },
+      "preview": "thumbs/slot-k023.svg",
+      "detail": {
+        "summary": "A heritage cast-iron and glazed street booth topped by a curved domed crown, mullioned glass doors, recessed brass handset shelf, and warm interior ceiling globe.",
+        "category": "shelter",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Domed roof, arrayed window panes, and interior shelf details fit standard effort."
+        },
+        "slot_box": {
+          "min": [
+            -0.9,
+            -0.01,
+            -0.9
+          ],
+          "max": [
+            0.9,
+            2.92,
+            0.9
+          ]
+        },
+        "preview": "thumbs/slot-k023.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.9..0.9], Y [0..2.9], Z [-0.9..0.9] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k024",
+      "item_id": "k024",
+      "title": "Wrought-Iron Hanging Flower Stand",
+      "category": "planter",
+      "tier": "starter",
+      "points": 1,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          26.8,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        1.4,
+        1.4
+      ],
+      "max_height_m": 2.4,
+      "envelope": {
+        "min": [
+          -0.7,
+          -0.01,
+          -0.7
+        ],
+        "max": [
+          0.7,
+          2.42,
+          0.7
+        ]
+      },
+      "preview": "thumbs/slot-k024.svg",
+      "detail": {
+        "summary": "A turned iron sidewalk stanchion sprouting three scrolled curved brackets that cradle ribbed copper hanging baskets overflowing with rounded foliage.",
+        "category": "planter",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Three radial scroll curves and turned copper bowls keep geometry expressive and light."
+        },
+        "slot_box": {
+          "min": [
+            -0.7,
+            -0.01,
+            -0.7
+          ],
+          "max": [
+            0.7,
+            2.42,
+            0.7
+          ]
+        },
+        "preview": "thumbs/slot-k024.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.7..0.7], Y [0..2.4], Z [-0.7..0.7] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k025",
+      "item_id": "k025",
+      "title": "Stone Amphitheatre Bench Pair",
+      "category": "bench",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -26.8,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        3.2,
+        1.8
+      ],
+      "max_height_m": 1.1,
+      "envelope": {
+        "min": [
+          -1.6,
+          -0.01,
+          -0.9
+        ],
+        "max": [
+          1.6,
+          1.12,
+          0.9
+        ]
+      },
+      "preview": "thumbs/slot-k025.svg",
+      "detail": {
+        "summary": "Two gently curved carved limestone promenade benches with fluted console supports, chamfered bullnose seats, and bronze end-stop armrests.",
+        "category": "bench",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Curved stone seating arcs on sculpted supports deliver strong architectural poise."
+        },
+        "slot_box": {
+          "min": [
+            -1.6,
+            -0.01,
+            -0.9
+          ],
+          "max": [
+            1.6,
+            1.12,
+            0.9
+          ]
+        },
+        "preview": "thumbs/slot-k025.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.6..1.6], Y [0..1.1], Z [-0.9..0.9] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k026",
+      "item_id": "k026",
+      "title": "Bookstall Pavilion",
+      "category": "kiosk",
+      "tier": "showcase",
+      "points": 6,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          27,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        3.8,
+        2.2
+      ],
+      "max_height_m": 3.2,
+      "envelope": {
+        "min": [
+          -1.9,
+          -0.01,
+          -1.1
+        ],
+        "max": [
+          1.9,
+          3.22,
+          1.1
+        ]
+      },
+      "preview": "thumbs/slot-k026.svg",
+      "detail": {
+        "summary": "A covered timber-and-copper sidewalk bookstall with angled display trays, rows of bevelled book volumes, arched iron roof brackets, and a scalloped zinc canopy.",
+        "category": "kiosk",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Rich display shelving, arrayed book volumes, and arched ironwork showcase full Blender craft."
+        },
+        "slot_box": {
+          "min": [
+            -1.9,
+            -0.01,
+            -1.1
+          ],
+          "max": [
+            1.9,
+            3.22,
+            1.1
+          ]
+        },
+        "preview": "thumbs/slot-k026.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.9..1.9], Y [0..3.2], Z [-1.1..1.1] m.",
+          "Triangle budget (showcase): 18000 to 55000 unique triangles, >= 8 parts, >= 4 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 28 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k027",
+      "item_id": "k027",
+      "title": "Cast-Iron Street Name Plinth",
+      "category": "sign",
+      "tier": "starter",
+      "points": 1,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -31,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        1.4,
+        1
+      ],
+      "max_height_m": 1.7,
+      "envelope": {
+        "min": [
+          -0.7,
+          -0.01,
+          -0.5
+        ],
+        "max": [
+          0.7,
+          1.72,
+          0.5
+        ]
+      },
+      "preview": "thumbs/slot-k027.svg",
+      "detail": {
+        "summary": "A bevelled sandstone district marker capped with an arched bronze name tablet, scrolled iron side volutes, and stepped granite curb foot.",
+        "category": "sign",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Compact carved stone monument with curved bronze scroll sides."
+        },
+        "slot_box": {
+          "min": [
+            -0.7,
+            -0.01,
+            -0.5
+          ],
+          "max": [
+            0.7,
+            1.72,
+            0.5
+          ]
+        },
+        "preview": "thumbs/slot-k027.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.7..0.7], Y [0..1.7], Z [-0.5..0.5] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 18 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k028",
+      "item_id": "k028",
+      "title": "Trellis Archway Planter",
+      "category": "planter",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          31.2,
+          0,
+          -4
+        ],
+        "rotation_y_deg": 0
+      },
+      "footprint_m": [
+        2.8,
+        1.6
+      ],
+      "max_height_m": 3.1,
+      "envelope": {
+        "min": [
+          -1.4,
+          -0.01,
+          -0.8
+        ],
+        "max": [
+          1.4,
+          3.12,
+          0.8
+        ]
+      },
+      "preview": "thumbs/slot-k028.svg",
+      "detail": {
+        "summary": "Twin bevelled stone planter boxes bridged overhead by a vaulted wrought-iron garden trellis arch wrapped in curved climbing vine stems.",
+        "category": "planter",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Paired planters linked by an arched iron lattice and climbing curve vines."
+        },
+        "slot_box": {
+          "min": [
+            -1.4,
+            -0.01,
+            -0.8
+          ],
+          "max": [
+            1.4,
+            3.12,
+            0.8
+          ]
+        },
+        "preview": "thumbs/slot-k028.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-1.4..1.4], Y [0..3.1], Z [-0.8..0.8] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k029",
+      "item_id": "k029",
+      "title": "Harbor Signal Mast Lamp",
+      "category": "lamp",
+      "tier": "standard",
+      "points": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          -31,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        1.6,
+        1.6
+      ],
+      "max_height_m": 4,
+      "envelope": {
+        "min": [
+          -0.8,
+          -0.01,
+          -0.8
+        ],
+        "max": [
+          0.8,
+          4.02,
+          0.8
+        ]
+      },
+      "preview": "thumbs/slot-k029.svg",
+      "detail": {
+        "summary": "A tapered bronze maritime lamp mast with bolted circular base flange, curved cross-yard signal bar, Fresnel cage lantern, and wind-vane finial.",
+        "category": "lamp",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Tapered mast, curved yardarm, and caged Fresnel globe tie the street to the harbor."
+        },
+        "slot_box": {
+          "min": [
+            -0.8,
+            -0.01,
+            -0.8
+          ],
+          "max": [
+            0.8,
+            4.02,
+            0.8
+          ]
+        },
+        "preview": "thumbs/slot-k029.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-0.8..0.8], Y [0..4], Z [-0.8..0.8] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "id": "k030",
+      "item_id": "k030",
+      "title": "Bandstand Gazebo Pavilion",
+      "category": "shelter",
+      "tier": "showcase",
+      "points": 6,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "street_placement": {
+        "position": [
+          31.4,
+          0,
+          4.2
+        ],
+        "rotation_y_deg": 180
+      },
+      "footprint_m": [
+        4,
+        4
+      ],
+      "max_height_m": 4.2,
+      "envelope": {
+        "min": [
+          -2,
+          -0.01,
+          -2
+        ],
+        "max": [
+          2,
+          4.22,
+          2
+        ]
+      },
+      "preview": "thumbs/slot-k030.svg",
+      "detail": {
+        "summary": "An octagonal civic street bandstand raised on a bevelled stone platform with turned iron columns, scrolled spandrel arches, perimeter railings, and a tiered copper pagoda dome.",
+        "category": "shelter",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Full octagonal pavilion combining radial column arrays, curved spandrels, and a turned copper roof."
+        },
+        "slot_box": {
+          "min": [
+            -2,
+            -0.01,
+            -2
+          ],
+          "max": [
+            2,
+            4.22,
+            2
+          ]
+        },
+        "preview": "thumbs/slot-k030.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Prop-local bay box in metres (Y up): X [-2..2], Y [0..4.2], Z [-2..2] m.",
+          "Triangle budget (showcase): 18000 to 55000 unique triangles, >= 8 parts, >= 4 PBR materials.",
+          "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 28 face normals.",
+          "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+        ]
+      },
+      "part": null,
+      "geometry": null
+    }
+  ]
+}

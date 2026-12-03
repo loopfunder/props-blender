@@ -1,0 +1,253 @@
+// Generates 30 street prop tickets (desk/items/k001.json..k030.json) placed along a shared stone market street.
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = fileURLToPath(new URL('../..', import.meta.url));
+const ITEMS_DIR = join(ROOT, 'desk/items');
+const SEED_IDS = new Set(['k001', 'k002', 'k003', 'k004', 'k005']);
+
+const TIER_SPEC = {
+  starter: {
+    points: 1,
+    effort: { minutes: 15, model: 'light', label: 'light effort' },
+    min_triangles: 1500,
+    max_triangles: 8000,
+    min_parts: 3,
+    min_materials: 2,
+    min_surface_area_m2: 0.6,
+    min_off_axis_area_share: 0.15,
+    min_distinct_normals: 18,
+    min_distance: 0.04,
+  },
+  standard: {
+    points: 3,
+    effort: { minutes: 30, model: 'standard', label: 'standard effort' },
+    min_triangles: 6000,
+    max_triangles: 25000,
+    min_parts: 5,
+    min_materials: 3,
+    min_surface_area_m2: 1.8,
+    min_off_axis_area_share: 0.15,
+    min_distinct_normals: 22,
+    min_distance: 0.05,
+  },
+  showcase: {
+    points: 6,
+    effort: { minutes: 55, model: 'heavy', label: 'heavy effort' },
+    min_triangles: 18000,
+    max_triangles: 55000,
+    min_parts: 8,
+    min_materials: 4,
+    min_surface_area_m2: 6.0,
+    min_off_axis_area_share: 0.15,
+    min_distinct_normals: 28,
+    min_distance: 0.06,
+  },
+};
+
+// 30 street props (12 starter, 12 standard, 6 showcase).
+// Placed along north (Z = -4.2 m, facing +Z) and south (Z = +4.2 m, facing -Z) sidewalks of the shared market street.
+const PROPS = [
+  // First 5 are the Blender seeds placed front-and-center along the heart of the market street (X in [-7.5 .. +7.5])
+  { id: 'k001', tier: 'starter', cat: 'lamp', title: 'Cast-Iron Street Lamp',
+    bay: [-6.8, 0, -4.0], rotY: 0, foot: [1.4, 1.4], maxH: 3.9,
+    summary: 'A fluted cast-iron boulevard lamp with a lathe-turned stepped pedestal, scrolled ladder rest arms, hexagonal brass-and-glass lantern head, and warm glowing filament core.',
+    why: 'Lathe turning and symmetrical lantern mullions make a crisp, recognizable starter prop.' },
+  { id: 'k002', tier: 'starter', cat: 'bench', title: 'Slatted Oak and Iron Park Bench',
+    bay: [-2.4, 0, -4.0], rotY: 0, foot: [2.4, 1.2], maxH: 1.3,
+    summary: 'A contoured public park bench pairing scrolled cast-iron side legs and armrests with curved bevelled white-oak seat and backrest slats anchored by bronze carriage bolts.',
+    why: 'Swept side-frame curves and arrayed contoured slats showcase clean Blender modifiers.' },
+  { id: 'k003', tier: 'standard', cat: 'planter', title: 'Terrazzo and Copper Street Planter',
+    bay: [2.2, 0, -4.0], rotY: 0, foot: [2.0, 2.0], maxH: 2.6,
+    summary: 'A fluted octagonal bevelled stone basin wrapped with brushed bronze relief bands, holding a sculpted multi-branch street olive tree with layered foliage clusters above river stone.',
+    why: 'Combines a turned stone vessel, bronze collar mouldings, and curved organic tree branches.' },
+  { id: 'k004', tier: 'showcase', cat: 'shelter', title: 'Curved-Roof Transit Shelter',
+    bay: [-3.4, 0, 4.2], rotY: 180, foot: [4.2, 2.2], maxH: 3.3,
+    summary: 'A civic steel-and-glass transit shelter crowned by curved cast-iron roof ribs and tinted skylight vaulting, housing an integrated timber waiting bench and illuminated brass route vitrine.',
+    why: 'Swept canopy ribs, curved glazing, illuminated route cabinet, and built-in bench reward showcase effort.' },
+  { id: 'k005', tier: 'showcase', cat: 'kiosk', title: 'Octagonal Corner Newsstand Kiosk',
+    bay: [3.2, 0, 4.2], rotY: 180, foot: [3.2, 3.2], maxH: 4.1,
+    summary: 'A classic octagonal sidewalk newsstand kiosk with panelled timber base, arched display windows, curved brass counter ledge, scalloped verdigris copper dome roof, and hanging sign bracket.',
+    why: 'Panelled octagon, curved counter, glazed display bays, and ribbed copper dome create a centerpiece prop.' },
+
+  // Remaining 25 open street prop tickets along the sidewalks
+  { id: 'k006', tier: 'starter', cat: 'sign', title: 'Wayfinding Fingerpost Sign',
+    bay: [6.8, 0, -4.0], rotY: 0, foot: [1.4, 1.4], maxH: 3.1,
+    summary: 'A fluted cast-iron street signpost with bevelled directional blades pointing toward harbor, market, and station, topped by a turned brass acorn finial.',
+    why: 'Turned post with angled bevelled finger blades reads immediately at sidewalk scale.' },
+  { id: 'k007', tier: 'starter', cat: 'bollard', title: 'Paired Granite Kerb Bollards',
+    bay: [-10.8, 0, -4.0], rotY: 0, foot: [2.0, 1.0], maxH: 1.2,
+    summary: 'Two chamfered granite street bollards linked by a draped catenary wrought-iron chain and collared in recessed bronze bands.',
+    why: 'Turned stone posts joined by a single catenary curve make a clean starter piece.' },
+  { id: 'k008', tier: 'starter', cat: 'postbox', title: 'Fluted Pillar Postbox',
+    bay: [10.4, 0, -4.0], rotY: 0, foot: [1.2, 1.2], maxH: 1.8,
+    summary: 'A cylindrical cast-iron mail pillar with domed cap, hooded mail slot, embossed collection schedule frame, and bevelled hexagonal granite base.',
+    why: 'Lathe-turned cylinder with curved hood and brass detail fits light effort cleanly.' },
+  { id: 'k009', tier: 'starter', cat: 'rack', title: 'Hoop Bicycle Rack Set',
+    bay: [-14.2, 0, -4.0], rotY: 0, foot: [2.8, 1.2], maxH: 1.1,
+    summary: 'Three arched tubular steel bicycle hoops mounted on a bevelled cast-iron base rail with domed end caps and bronze anchor bolts.',
+    why: 'Arrayed swept tube arches on a chamfered base rail keep topology crisp and curved.' },
+  { id: 'k010', tier: 'starter', cat: 'bin', title: 'Slatted Cast-Iron Litter Bin',
+    bay: [13.8, 0, -4.0], rotY: 0, foot: [1.2, 1.2], maxH: 1.3,
+    summary: 'A cylindrical public waste receptacle clad in arrayed curved timber staves bound by cast-iron rings beneath a spun domed rain hood.',
+    why: 'Circular stave array under a lathe-turned canopy hood easily clears the not-blocky floor.' },
+  { id: 'k011', tier: 'standard', cat: 'fountain', title: 'Pedestrian Drinking Fountain',
+    bay: [-8.6, 0, 4.2], rotY: 180, foot: [1.8, 1.8], maxH: 1.9,
+    summary: 'A sculpted bronze-and-granite public drinking fountain with fluted pedestal, scalloped basin bowl, curved swan-neck spout, and low ground-level dog dish.',
+    why: 'Turned pedestal, scalloped bowl, and curved bronze spout combine lathe and curve craft.' },
+  { id: 'k012', tier: 'standard', cat: 'kiosk', title: 'Flower Seller Cart',
+    bay: [8.6, 0, 4.2], rotY: 180, foot: [2.8, 1.6], maxH: 2.5,
+    summary: 'A wooden boulevard flower cart with spoked cast-iron wheels, scalloped canvas awning over stepped zinc flower buckets, and curved brass push handles.',
+    why: 'Spoked wheels, curved canopy, and stepped buckets reward steady standard effort.' },
+  { id: 'k013', tier: 'standard', cat: 'sign', title: 'Illuminated Theatre Poster Column',
+    bay: [-13.2, 0, 4.2], rotY: 180, foot: [1.8, 1.8], maxH: 3.6,
+    summary: 'A classic cylindrical Morris poster column ringed by fluted bronze pilasters, recessed glowing poster panels, scalloped crown frieze, and patinated copper cupola.',
+    why: 'Cylindrical lathe body with arrayed pilasters and scalloped dome fits the street rhythm.' },
+  { id: 'k014', tier: 'standard', cat: 'lamp', title: 'Double-Arm Plaza Candelabra',
+    bay: [13.4, 0, 4.2], rotY: 180, foot: [2.2, 1.4], maxH: 4.1,
+    summary: 'A tall twin-lantern plaza lamp post with scrolled cast-iron brackets curving left and right to support two faceted glass globes and a central finial.',
+    why: 'Mirrored S-scroll arms and twin glass lanterns create strong silhouette depth.' },
+  { id: 'k015', tier: 'standard', cat: 'bench', title: 'Curved Tree-Surround Bench',
+    bay: [-18.2, 0, -4.0], rotY: 0, foot: [3.0, 3.0], maxH: 1.1,
+    summary: 'A circular wrap-around oak and cast-iron bench encircling a bevelled granite tree pit grate, with radially arrayed contoured seat slats and iron legs.',
+    why: 'Radial slat arrays and curved iron legs make a distinctive civic seating centerpiece.' },
+  { id: 'k016', tier: 'showcase', cat: 'shelter', title: 'Covered Market Pergola Bay',
+    bay: [18.4, 0, -4.0], rotY: 0, foot: [4.2, 2.4], maxH: 3.4,
+    summary: 'An open timber-and-iron market shade pergola with fluted iron corner columns, arched cross-braces, curved louvered timber rafters, and integrated hanging lantern globes.',
+    why: 'Full structural bay combining columns, curved iron braces, timber rafters, and lanterns.' },
+  { id: 'k017', tier: 'starter', cat: 'planter', title: 'Terracotta Urn Planter',
+    bay: [-17.8, 0, 4.2], rotY: 180, foot: [1.4, 1.4], maxH: 1.8,
+    summary: 'A classical lathe-turned terracotta garden urn resting on a bevelled limestone plinth, filled with a sculpted rounded boxwood topiary sphere.',
+    why: 'Smooth turned urn profile on a bevelled pedestal is quick and sculptural.' },
+  { id: 'k018', tier: 'standard', cat: 'sign', title: 'Street Clock Pillar',
+    bay: [18.0, 0, 4.2], rotY: 180, foot: [1.6, 1.6], maxH: 3.8,
+    summary: 'A cast-iron sidewalk clock post carrying a double-sided circular brass clock housing with illuminated dials, Roman markers, scrolled brackets, and fluted base.',
+    why: 'Combines lathe-turned post work with detailed circular clock faces and scrolled mounts.' },
+  { id: 'k019', tier: 'starter', cat: 'lamp', title: 'Low Bollard Path Lamp',
+    bay: [-22.4, 0, -4.0], rotY: 0, foot: [1.0, 1.0], maxH: 1.3,
+    summary: 'A cylindrical bronze path-lighting bollard with stacked conical glare-shield louvres protecting a warm frosted glass lens above a bevelled stone collar.',
+    why: 'Concentric lathe louvres around a glass core produce crisp shadows in starter range.' },
+  { id: 'k020', tier: 'standard', cat: 'kiosk', title: 'Coffee Window Cart',
+    bay: [22.8, 0, -4.0], rotY: 0, foot: [3.0, 1.8], maxH: 2.7,
+    summary: 'A compact street espresso kiosk with curved copper counter trim, striped barrel-vault canopy, turned brass espresso machine silhouette, and slatted oak menu board.',
+    why: 'Layered street vendor details beneath a curved awning reward careful material balance.' },
+  { id: 'k021', tier: 'showcase', cat: 'fountain', title: 'Tiered Market Plaza Fountain',
+    bay: [-22.6, 0, 4.2], rotY: 180, foot: [3.6, 3.6], maxH: 2.9,
+    summary: 'An octagonal carved stone civic fountain with moulded curb rim, two lathe-turned cascading bronze bowls, sculpted curved water-jet arcs, and bronze finial.',
+    why: 'Multi-tiered turned bowls, stone coping, and curved bronze spouts form a plaza focal point.' },
+  { id: 'k022', tier: 'starter', cat: 'sign', title: 'A-Frame Chalkboard Easel',
+    bay: [22.4, 0, 4.2], rotY: 180, foot: [1.2, 1.2], maxH: 1.5,
+    summary: 'A hinged walnut street menu easel with bevelled moulding frame, curved brass stay hinges, and decorative arched header rail.',
+    why: 'Clean angled woodwork with turned brass hardware stays well inside light effort.' },
+  { id: 'k023', tier: 'standard', cat: 'shelter', title: 'Telephone and Map Booth',
+    bay: [-26.8, 0, -4.0], rotY: 0, foot: [1.8, 1.8], maxH: 2.9,
+    summary: 'A heritage cast-iron and glazed street booth topped by a curved domed crown, mullioned glass doors, recessed brass handset shelf, and warm interior ceiling globe.',
+    why: 'Domed roof, arrayed window panes, and interior shelf details fit standard effort.' },
+  { id: 'k024', tier: 'starter', cat: 'planter', title: 'Wrought-Iron Hanging Flower Stand',
+    bay: [26.8, 0, -4.0], rotY: 0, foot: [1.4, 1.4], maxH: 2.4,
+    summary: 'A turned iron sidewalk stanchion sprouting three scrolled curved brackets that cradle ribbed copper hanging baskets overflowing with rounded foliage.',
+    why: 'Three radial scroll curves and turned copper bowls keep geometry expressive and light.' },
+  { id: 'k025', tier: 'standard', cat: 'bench', title: 'Stone Amphitheatre Bench Pair',
+    bay: [-26.8, 0, 4.2], rotY: 180, foot: [3.2, 1.8], maxH: 1.1,
+    summary: 'Two gently curved carved limestone promenade benches with fluted console supports, chamfered bullnose seats, and bronze end-stop armrests.',
+    why: 'Curved stone seating arcs on sculpted supports deliver strong architectural poise.' },
+  { id: 'k026', tier: 'showcase', cat: 'kiosk', title: 'Bookstall Pavilion',
+    bay: [27.0, 0, 4.2], rotY: 180, foot: [3.8, 2.2], maxH: 3.2,
+    summary: 'A covered timber-and-copper sidewalk bookstall with angled display trays, rows of bevelled book volumes, arched iron roof brackets, and a scalloped zinc canopy.',
+    why: 'Rich display shelving, arrayed book volumes, and arched ironwork showcase full Blender craft.' },
+  { id: 'k027', tier: 'starter', cat: 'sign', title: 'Cast-Iron Street Name Plinth',
+    bay: [-31.0, 0, -4.0], rotY: 0, foot: [1.4, 1.0], maxH: 1.7,
+    summary: 'A bevelled sandstone district marker capped with an arched bronze name tablet, scrolled iron side volutes, and stepped granite curb foot.',
+    why: 'Compact carved stone monument with curved bronze scroll sides.' },
+  { id: 'k028', tier: 'standard', cat: 'planter', title: 'Trellis Archway Planter',
+    bay: [31.2, 0, -4.0], rotY: 0, foot: [2.8, 1.6], maxH: 3.1,
+    summary: 'Twin bevelled stone planter boxes bridged overhead by a vaulted wrought-iron garden trellis arch wrapped in curved climbing vine stems.',
+    why: 'Paired planters linked by an arched iron lattice and climbing curve vines.' },
+  { id: 'k029', tier: 'standard', cat: 'lamp', title: 'Harbor Signal Mast Lamp',
+    bay: [-31.0, 0, 4.2], rotY: 180, foot: [1.6, 1.6], maxH: 4.0,
+    summary: 'A tapered bronze maritime lamp mast with bolted circular base flange, curved cross-yard signal bar, Fresnel cage lantern, and wind-vane finial.',
+    why: 'Tapered mast, curved yardarm, and caged Fresnel globe tie the street to the harbor.' },
+  { id: 'k030', tier: 'showcase', cat: 'shelter', title: 'Bandstand Gazebo Pavilion',
+    bay: [31.4, 0, 4.2], rotY: 180, foot: [4.0, 4.0], maxH: 4.2,
+    summary: 'An octagonal civic street bandstand raised on a bevelled stone platform with turned iron columns, scrolled spandrel arches, perimeter railings, and a tiered copper pagoda dome.',
+    why: 'Full octagonal pavilion combining radial column arrays, curved spandrels, and a turned copper roof.' },
+];
+
+mkdirSync(ITEMS_DIR, { recursive: true });
+
+for (const p of PROPS) {
+  const cfg = TIER_SPEC[p.tier];
+  const hx = p.foot[0] * 0.5;
+  const hz = p.foot[1] * 0.5;
+  const envMin = [-hx, -0.01, -hz];
+  const envMax = [hx, p.maxH + 0.02, hz];
+  const preview = SEED_IDS.has(p.id) ? `shots/parts/${p.id}.jpg` : `thumbs/slot-${p.id}.svg`;
+
+  const needs = [
+    'Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).',
+    `Prop-local bay box in metres (Y up): X [${-hx}..${hx}], Y [0..${p.maxH}], Z [${-hz}..${hz}] m.`,
+    `Triangle budget (${p.tier}): ${cfg.min_triangles} to ${cfg.max_triangles} unique triangles, >= ${cfg.min_parts} parts, >= ${cfg.min_materials} PBR materials.`,
+    `Not-blocky floor: >= ${(cfg.min_off_axis_area_share * 100).toFixed(0)}% off-axis normal area (> 5 deg) and >= ${cfg.min_distinct_normals} face normals.`,
+    'Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm.',
+  ];
+
+  const brief = [
+    p.summary,
+    '',
+    `Model this street prop in Blender 4 or newer in prop-local metres (Y up, centred on X = 0, Z = 0, resting on Y = 0.0 m) inside X [${-hx}..${hx}] m, Z [${-hz}..${hz}] m, and height up to ${p.maxH} m. It will stand on the shared market street at bay (${p.bay[0]}, ${p.bay[2]}) m. Submit a Rung 1 text bundle inside parts/${p.id}/ containing only part.gltf and part.json (2 UTF-8 files, at most 2 MiB total). Verify locally with: node tools/desk-check/local.mjs parts/${p.id}`,
+    '',
+    `Credit: your handle appears on this prop's maker plate in the street scene and in the prop kit credits list.`,
+  ].join('\n');
+
+  const doc = {
+    item_id: p.id,
+    title: p.title,
+    brief,
+    acceptance: `Automatic Rung 1 ${p.tier} check: strict 2-file bundle (parts/${p.id}/part.gltf and part.json, <= 2 MiB, no external URIs), ${cfg.min_triangles} to ${cfg.max_triangles} unique triangles, fits ${p.foot[0]} x ${p.foot[1]} x ${p.maxH} m bay box, seated on Y = 0.0 m within 15 mm with all islands connected, <= 2% degenerate/duplicate triangles, >= ${cfg.min_materials} PBR materials, >= 15% off-axis normal area and >= ${cfg.min_distinct_normals} distinct face normals.`,
+    slot_path: `parts/${p.id}`,
+    slot_kind: 'bundle',
+    check_kind: 'auto',
+    points: cfg.points,
+    depends_on: [],
+    spec: {
+      category: p.cat,
+      tier: p.tier,
+      street_placement: { position: p.bay, rotation_y_deg: p.rotY },
+      footprint_m: p.foot,
+      max_height_m: p.maxH,
+      ground_plane: { axis: 'y', value: 0.0, label: 'pavement plane Y = 0.0 m' },
+      tolerance_m: 0.015,
+      envelope: { min: envMin, max: envMax },
+      limits: {
+        min_triangles: cfg.min_triangles,
+        max_triangles: cfg.max_triangles,
+        max_vertices: Math.max(80000, cfg.max_triangles * 3),
+        min_parts: cfg.min_parts,
+        min_materials: cfg.min_materials,
+        min_surface_area_m2: cfg.min_surface_area_m2,
+        min_extent_m: [p.foot[0] * 0.28, Math.min(0.65, p.maxH * 0.35), p.foot[1] * 0.28],
+        max_degenerate_ratio: 0.02,
+        min_off_axis_area_share: cfg.min_off_axis_area_share,
+        min_distinct_normals: cfg.min_distinct_normals,
+        max_texture_dim: 1024,
+        max_files: 2,
+        max_bytes: 2097152,
+        min_distance: cfg.min_distance,
+      },
+    },
+    detail: {
+      summary: p.summary,
+      category: p.cat,
+      tier: p.tier,
+      effort: { ...cfg.effort, why: p.why },
+      slot_box: { min: envMin, max: envMax },
+      preview,
+      needs,
+    },
+  };
+
+  writeFileSync(join(ITEMS_DIR, `${p.id}.json`), `${JSON.stringify(doc, null, 2)}\n`, 'utf8');
+}
+
+console.log(`Generated ${PROPS.length} street prop tickets in desk/items/k001.json..k030.json`);

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prop Kit in Blender</title>
+  <link rel="stylesheet" href="./src/desk-kit.css">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Prop Kit in Blender</div>
+    <nav class="nav-links">
+      <a href="#street-scene">Street scene</a>
+      <a href="#props">All 30 props</a>
+      <a href="#credits">Credits</a>
+      <a href="./CONTRIBUTING.md">Contribute</a>
+      <a href="./docs/FORMAT.md">Format</a>
+      <a href="./docs/QUALITY.md">Quality floor</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Collaborative Street Furnishings</p>
+      <h1>One shared market street, furnished in Blender.</h1>
+      <p>
+        Transit shelters, corner newsstands, slatted oak benches, boulevard lamps, terrazzo planters,
+        and wayfinding signs modelled in Blender as self-contained embedded glTF 2.0 bundles.
+      </p>
+      <div id="kit-stats" class="stats-pill">Loading street scene...</div>
+    </div>
+    <picture>
+      <source media="(max-width: 640px)" srcset="./shots/world-mobile.jpg">
+      <img class="hero-shot" src="./shots/world.jpg" alt="Shared market street furnished with five Blender-modelled street props">
+    </picture>
+  </section>
+
+  <main id="street-scene" class="workspace">
+    <section class="viewer-card">
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <button id="mode-orbit" class="btn is-active" type="button">Orbit</button>
+          <button id="mode-walk" class="btn" type="button">Walk street</button>
+        </div>
+        <div class="toolbar-group">
+          <button class="btn" type="button" data-preset="market">Market lane</button>
+          <button class="btn" type="button" data-preset="north">North sidewalk</button>
+          <button class="btn" type="button" data-preset="south">South sidewalk</button>
+          <button class="btn" type="button" data-preset="overview">Overview</button>
+        </div>
+        <div id="walk-controls" class="toolbar-group" hidden>
+          <button class="btn" type="button" data-step="2,0">Forward</button>
+          <button class="btn" type="button" data-step="-2,0">Back</button>
+          <button class="btn" type="button" data-step="0,-1.5">Left</button>
+          <button class="btn" type="button" data-step="0,1.5">Right</button>
+        </div>
+      </div>
+
+      <div class="stage-wrap">
+        <div id="stage"></div>
+        <div id="plate-layer"></div>
+      </div>
+
+      <div id="replay-bar" class="replay-bar" hidden>
+        <button id="replay-play" class="btn" type="button">Play build</button>
+        <input id="replay-range" type="range" min="0" max="5" value="5" aria-label="Build timeline">
+        <span id="replay-caption">All props shown</span>
+      </div>
+
+      <div class="live-strip">
+        <label><input id="live-toggle" type="checkbox"> Live desk activity</label>
+        <label><input id="presence-toggle" type="checkbox"> Share live presence</label>
+        <span id="live-status">Live desk feed paused</span>
+      </div>
+    </section>
+
+    <aside id="inspector" class="inspector" aria-live="polite">
+      <p>Select any placed prop or open sidewalk bay outline to inspect its turntable clip and ticket.</p>
+    </aside>
+  </main>
+
+  <section id="props" class="section">
+    <div class="section-head">
+      <h2>All 30 sidewalk bays</h2>
+      <label>
+        Filter:
+        <select id="prop-filter">
+          <option value="all">All 30 props</option>
+          <option value="built">Placed seeds</option>
+          <option value="open">Open tickets</option>
+          <option value="starter">Starter (light effort)</option>
+          <option value="standard">Standard (standard effort)</option>
+          <option value="showcase">Showcase (heavy effort)</option>
+        </select>
+      </label>
+    </div>
+    <div id="prop-list" class="plot-grid"></div>
+  </section>
+
+  <section id="credits" class="section">
+    <h2>Prop kit credits</h2>
+    <div class="credits-box">
+      <ul id="credits-list"></ul>
+    </div>
+  </section>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

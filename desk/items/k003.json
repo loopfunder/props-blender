@@ -1,0 +1,97 @@
+{
+  "item_id": "k003",
+  "title": "Terrazzo and Copper Street Planter",
+  "brief": "A fluted octagonal bevelled stone basin wrapped with brushed bronze relief bands, holding a sculpted multi-branch street olive tree with layered foliage clusters above river stone.\n\nModel this street prop in Blender 4 or newer in prop-local metres (Y up, centred on X = 0, Z = 0, resting on Y = 0.0 m) inside X [-1..1] m, Z [-1..1] m, and height up to 2.6 m. It will stand on the shared market street at bay (2.2, -4) m. Submit a Rung 1 text bundle inside parts/k003/ containing only part.gltf and part.json (2 UTF-8 files, at most 2 MiB total). Verify locally with: node tools/desk-check/local.mjs parts/k003\n\nCredit: your handle appears on this prop's maker plate in the street scene and in the prop kit credits list.",
+  "acceptance": "Automatic Rung 1 standard check: strict 2-file bundle (parts/k003/part.gltf and part.json, <= 2 MiB, no external URIs), 6000 to 25000 unique triangles, fits 2 x 2 x 2.6 m bay box, seated on Y = 0.0 m within 15 mm with all islands connected, <= 2% degenerate/duplicate triangles, >= 3 PBR materials, >= 15% off-axis normal area and >= 22 distinct face normals.",
+  "slot_path": "parts/k003",
+  "slot_kind": "bundle",
+  "check_kind": "auto",
+  "points": 3,
+  "depends_on": [],
+  "spec": {
+    "category": "planter",
+    "tier": "standard",
+    "street_placement": {
+      "position": [
+        2.2,
+        0,
+        -4
+      ],
+      "rotation_y_deg": 0
+    },
+    "footprint_m": [
+      2,
+      2
+    ],
+    "max_height_m": 2.6,
+    "ground_plane": {
+      "axis": "y",
+      "value": 0,
+      "label": "pavement plane Y = 0.0 m"
+    },
+    "tolerance_m": 0.015,
+    "envelope": {
+      "min": [
+        -1,
+        -0.01,
+        -1
+      ],
+      "max": [
+        1,
+        2.62,
+        1
+      ]
+    },
+    "limits": {
+      "min_triangles": 6000,
+      "max_triangles": 25000,
+      "max_vertices": 80000,
+      "min_parts": 5,
+      "min_materials": 3,
+      "min_surface_area_m2": 1.8,
+      "min_extent_m": [
+        0.56,
+        0.65,
+        0.56
+      ],
+      "max_degenerate_ratio": 0.02,
+      "min_off_axis_area_share": 0.15,
+      "min_distinct_normals": 22,
+      "max_texture_dim": 1024,
+      "max_files": 2,
+      "max_bytes": 2097152,
+      "min_distance": 0.05
+    }
+  },
+  "detail": {
+    "summary": "A fluted octagonal bevelled stone basin wrapped with brushed bronze relief bands, holding a sculpted multi-branch street olive tree with layered foliage clusters above river stone.",
+    "category": "planter",
+    "tier": "standard",
+    "effort": {
+      "minutes": 30,
+      "model": "standard",
+      "label": "standard effort",
+      "why": "Combines a turned stone vessel, bronze collar mouldings, and curved organic tree branches."
+    },
+    "slot_box": {
+      "min": [
+        -1,
+        -0.01,
+        -1
+      ],
+      "max": [
+        1,
+        2.62,
+        1
+      ]
+    },
+    "preview": "shots/parts/k003.jpg",
+    "needs": [
+      "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+      "Prop-local bay box in metres (Y up): X [-1..1], Y [0..2.6], Z [-1..1] m.",
+      "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 3 PBR materials.",
+      "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 22 face normals.",
+      "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+    ]
+  }
+}

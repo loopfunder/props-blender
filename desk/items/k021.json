@@ -1,0 +1,97 @@
+{
+  "item_id": "k021",
+  "title": "Tiered Market Plaza Fountain",
+  "brief": "An octagonal carved stone civic fountain with moulded curb rim, two lathe-turned cascading bronze bowls, sculpted curved water-jet arcs, and bronze finial.\n\nModel this street prop in Blender 4 or newer in prop-local metres (Y up, centred on X = 0, Z = 0, resting on Y = 0.0 m) inside X [-1.8..1.8] m, Z [-1.8..1.8] m, and height up to 2.9 m. It will stand on the shared market street at bay (-22.6, 4.2) m. Submit a Rung 1 text bundle inside parts/k021/ containing only part.gltf and part.json (2 UTF-8 files, at most 2 MiB total). Verify locally with: node tools/desk-check/local.mjs parts/k021\n\nCredit: your handle appears on this prop's maker plate in the street scene and in the prop kit credits list.",
+  "acceptance": "Automatic Rung 1 showcase check: strict 2-file bundle (parts/k021/part.gltf and part.json, <= 2 MiB, no external URIs), 18000 to 55000 unique triangles, fits 3.6 x 3.6 x 2.9 m bay box, seated on Y = 0.0 m within 15 mm with all islands connected, <= 2% degenerate/duplicate triangles, >= 4 PBR materials, >= 15% off-axis normal area and >= 28 distinct face normals.",
+  "slot_path": "parts/k021",
+  "slot_kind": "bundle",
+  "check_kind": "auto",
+  "points": 6,
+  "depends_on": [],
+  "spec": {
+    "category": "fountain",
+    "tier": "showcase",
+    "street_placement": {
+      "position": [
+        -22.6,
+        0,
+        4.2
+      ],
+      "rotation_y_deg": 180
+    },
+    "footprint_m": [
+      3.6,
+      3.6
+    ],
+    "max_height_m": 2.9,
+    "ground_plane": {
+      "axis": "y",
+      "value": 0,
+      "label": "pavement plane Y = 0.0 m"
+    },
+    "tolerance_m": 0.015,
+    "envelope": {
+      "min": [
+        -1.8,
+        -0.01,
+        -1.8
+      ],
+      "max": [
+        1.8,
+        2.92,
+        1.8
+      ]
+    },
+    "limits": {
+      "min_triangles": 18000,
+      "max_triangles": 55000,
+      "max_vertices": 165000,
+      "min_parts": 8,
+      "min_materials": 4,
+      "min_surface_area_m2": 6,
+      "min_extent_m": [
+        1.0080000000000002,
+        0.65,
+        1.0080000000000002
+      ],
+      "max_degenerate_ratio": 0.02,
+      "min_off_axis_area_share": 0.15,
+      "min_distinct_normals": 28,
+      "max_texture_dim": 1024,
+      "max_files": 2,
+      "max_bytes": 2097152,
+      "min_distance": 0.06
+    }
+  },
+  "detail": {
+    "summary": "An octagonal carved stone civic fountain with moulded curb rim, two lathe-turned cascading bronze bowls, sculpted curved water-jet arcs, and bronze finial.",
+    "category": "fountain",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 55,
+      "model": "heavy",
+      "label": "heavy effort",
+      "why": "Multi-tiered turned bowls, stone coping, and curved bronze spouts form a plaza focal point."
+    },
+    "slot_box": {
+      "min": [
+        -1.8,
+        -0.01,
+        -1.8
+      ],
+      "max": [
+        1.8,
+        2.92,
+        1.8
+      ]
+    },
+    "preview": "thumbs/slot-k021.svg",
+    "needs": [
+      "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+      "Prop-local bay box in metres (Y up): X [-1.8..1.8], Y [0..2.9], Z [-1.8..1.8] m.",
+      "Triangle budget (showcase): 18000 to 55000 unique triangles, >= 8 parts, >= 4 PBR materials.",
+      "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 28 face normals.",
+      "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+    ]
+  }
+}

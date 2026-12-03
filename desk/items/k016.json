@@ -1,0 +1,97 @@
+{
+  "item_id": "k016",
+  "title": "Covered Market Pergola Bay",
+  "brief": "An open timber-and-iron market shade pergola with fluted iron corner columns, arched cross-braces, curved louvered timber rafters, and integrated hanging lantern globes.\n\nModel this street prop in Blender 4 or newer in prop-local metres (Y up, centred on X = 0, Z = 0, resting on Y = 0.0 m) inside X [-2.1..2.1] m, Z [-1.2..1.2] m, and height up to 3.4 m. It will stand on the shared market street at bay (18.4, -4) m. Submit a Rung 1 text bundle inside parts/k016/ containing only part.gltf and part.json (2 UTF-8 files, at most 2 MiB total). Verify locally with: node tools/desk-check/local.mjs parts/k016\n\nCredit: your handle appears on this prop's maker plate in the street scene and in the prop kit credits list.",
+  "acceptance": "Automatic Rung 1 showcase check: strict 2-file bundle (parts/k016/part.gltf and part.json, <= 2 MiB, no external URIs), 18000 to 55000 unique triangles, fits 4.2 x 2.4 x 3.4 m bay box, seated on Y = 0.0 m within 15 mm with all islands connected, <= 2% degenerate/duplicate triangles, >= 4 PBR materials, >= 15% off-axis normal area and >= 28 distinct face normals.",
+  "slot_path": "parts/k016",
+  "slot_kind": "bundle",
+  "check_kind": "auto",
+  "points": 6,
+  "depends_on": [],
+  "spec": {
+    "category": "shelter",
+    "tier": "showcase",
+    "street_placement": {
+      "position": [
+        18.4,
+        0,
+        -4
+      ],
+      "rotation_y_deg": 0
+    },
+    "footprint_m": [
+      4.2,
+      2.4
+    ],
+    "max_height_m": 3.4,
+    "ground_plane": {
+      "axis": "y",
+      "value": 0,
+      "label": "pavement plane Y = 0.0 m"
+    },
+    "tolerance_m": 0.015,
+    "envelope": {
+      "min": [
+        -2.1,
+        -0.01,
+        -1.2
+      ],
+      "max": [
+        2.1,
+        3.42,
+        1.2
+      ]
+    },
+    "limits": {
+      "min_triangles": 18000,
+      "max_triangles": 55000,
+      "max_vertices": 165000,
+      "min_parts": 8,
+      "min_materials": 4,
+      "min_surface_area_m2": 6,
+      "min_extent_m": [
+        1.1760000000000002,
+        0.65,
+        0.672
+      ],
+      "max_degenerate_ratio": 0.02,
+      "min_off_axis_area_share": 0.15,
+      "min_distinct_normals": 28,
+      "max_texture_dim": 1024,
+      "max_files": 2,
+      "max_bytes": 2097152,
+      "min_distance": 0.06
+    }
+  },
+  "detail": {
+    "summary": "An open timber-and-iron market shade pergola with fluted iron corner columns, arched cross-braces, curved louvered timber rafters, and integrated hanging lantern globes.",
+    "category": "shelter",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 55,
+      "model": "heavy",
+      "label": "heavy effort",
+      "why": "Full structural bay combining columns, curved iron braces, timber rafters, and lanterns."
+    },
+    "slot_box": {
+      "min": [
+        -2.1,
+        -0.01,
+        -1.2
+      ],
+      "max": [
+        2.1,
+        3.42,
+        1.2
+      ]
+    },
+    "preview": "thumbs/slot-k016.svg",
+    "needs": [
+      "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+      "Prop-local bay box in metres (Y up): X [-2.1..2.1], Y [0..3.4], Z [-1.2..1.2] m.",
+      "Triangle budget (showcase): 18000 to 55000 unique triangles, >= 8 parts, >= 4 PBR materials.",
+      "Not-blocky floor: >= 15% off-axis normal area (> 5 deg) and >= 28 face normals.",
+      "Seated cleanly on the pavement plane Y = 0.0 m within 15 mm with all triangle islands connected within 2 mm."
+    ]
+  }
+}
